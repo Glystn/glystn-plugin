@@ -11,7 +11,7 @@ A trend board costs 10 credits: say so and get a yes before starting one. Don't 
 
 ## Glystn's weekly board
 
-`get_weekly_trends` lists the trends of the latest completed week (or `weeksAgo`), ranked by virality, with an optional `category` and `trendType` (timely or evergreen). Its rows are named differently from a board's: `id`, `topic_label`, `post_count`, `trend_type`, `avg_likes` and `avg_like_outlier`. Pass a trend's `id` to `get_trend_board` as `trendId` for the posts behind it. Use it for "what's trending this week" without building anything.
+`get_weekly_trends` reads the latest saved week of Glystn's weekly board for US creators (or `weeksAgo`; `limit` sets how many topics, 25 by default): its topics in the board's order, each with its `stage` (new, rising, steady, cooling), `creators` this week and `creatorsLastWeek`, how many named `trends` it holds, its strongest ones (`leadTrends`), a `summary`, example links and a `url`. Use it for "what's trending this week" without building anything. For the songs, formats and memes inside a topic, call `search_trends` with the topic's `id` as `theme` (and the week's Monday as `week` for an older week). For what's working, `search_trends` with `sort: "breaks_out"` ranks trends by how often their posts broke out for their creator (10% is usual). Give creators, not post counts, as a weekly trend's size.
 
 ## A board for any topic
 
@@ -23,11 +23,11 @@ A trend board costs 10 credits: say so and get a yes before starting one. Don't 
 
 ## Trend labels
 
-Label the top 3 trends from monthly counts: one `count_mentions` per trend (one small row each), with the board's spec plus the trend's signature phrase as another `must` item, then compare the last 3 full months with the 3 before, never counting the month in progress. **Rising** is up 20% or more, **Fading** down 20% or more, **Steady** within 20%, and **One-off spike** is one month more than twice the others' median, then back down. On the weekly board, each trend's `trend_type` also says whether it is timely or evergreen.
+Label the top 3 trends from monthly counts: one `count_mentions` per trend (one small row each), with the board's spec plus the trend's signature phrase as another `must` item, then compare the last 3 full months with the 3 before, never counting the month in progress. **Rising** is up 20% or more, **Fading** down 20% or more, **Steady** within 20%, and **One-off spike** is one month more than twice the others' median, then back down. On the weekly board, use each topic's and trend's own `stage` instead.
 
 ## Report
 
-The top trends in order, each with what it is, how big it is, its label, how it performs (`avgLikes`, `avgLikeOutlier`; on the weekly board `avg_likes`, `avg_like_outlier`), and a linked example (quotes for the trend whose posts you pulled). Then what stands out: rising trends, formats that outperform, gaps nobody covers. Give each main claim a confidence (high, medium or low) with its reason (posts behind it, how many creators, whether it beats creators' usual), and name the evidence against it: a trend carried by a few creators, one viral post or paid posts, or a label resting on small monthly counts. Link the board (`boardUrl`) so the team can open it in Glystn.
+The top trends in order, each with what it is, how big it is, its label, how it performs (`avgLikes`, `avgLikeOutlier`; on the weekly board a trend's `breaksOut` rate against the usual 10%), and a linked example (quotes for the trend whose posts you pulled). Then what stands out: rising trends, formats that outperform, gaps nobody covers. Give each main claim a confidence (high, medium or low) with its reason (posts behind it, how many creators, whether it beats creators' usual), and name the evidence against it: a trend carried by a few creators, one viral post or paid posts, or a label resting on small monthly counts. Link the board (`boardUrl`) so the team can open it in Glystn.
 
 ## Ground rules
 
