@@ -7,7 +7,7 @@ description: Use when asked "why are mentions up", "what happened with X", "why 
 
 ## Credits
 
-Don't talk about credits: no costs in offers, plans or wrap-ups. Ask first, with the cost, only before a trend board (10 credits) or a run past about 25 credits.
+Don't talk about credits: no costs in offers, plans or wrap-ups. Ask first, with the cost, only before a trend board (10 credits, then 1 a week while it refreshes) or a run past about 25 credits.
 
 ## Steps
 
@@ -31,9 +31,9 @@ Don't talk about credits: no costs in offers, plans or wrap-ups. Ask first, with
 
 ## Freshness
 
-Glystn finds most posts as it crawls creators, so the last 7-10 days are still filling in. A recent week can read 20-30% low, and the last few days far lower.
+Glystn finds most posts as it crawls creators, so the last two to three weeks are still filling in. The latest week can read about half its final size, and the last few days far lower.
 
-- Never call a drop inside the last 10 days.
+- Never call a drop inside the last two to three weeks.
 - Say that a spike that started this week will grow as more posts land.
 
 ## Report

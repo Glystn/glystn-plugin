@@ -1,6 +1,6 @@
 {
   "name": "glystn",
-  "version": "1.12.2",
+  "version": "1.13.0",
   "description": "Search what people say in TikTok and Instagram videos: find content ideas, spot trends, size demand, pull real quotes, compare brands and find creators for any topic. Also reads YouTube videos by link.",
   "author": {
     "name": "Glystn",
@@ -41,7 +41,7 @@
   "interface": {
     "displayName": "Social Search by Glystn",
     "shortDescription": "TikTok & Instagram trends",
-    "longDescription": "Search what people actually say in TikTok and Instagram videos with Glystn in ChatGPT: the spoken words and captions, not just hashtags.\n\nWith Social Search by Glystn, you can:\n• Find content ideas: see which videos are beating a creator's usual numbers in your niche, and the hooks and formats behind them.\n• Check a trend or demand: count how many videos and creators mention a product, phrase or idea, and see how that has moved over the past year.\n• Hear people in their own words: pull exact quotes, each with a link, on what people love, hate and wish for.\n• Compare brands: share of voice for up to 8 brands, products or ideas, and what drives each one.\n• Find and vet creators: build a shortlist from what creators say on camera, with their usual views and where they are.\n• Read a video by link: the transcript and numbers for a TikTok, Instagram or YouTube video.\n\nFor creators, founders and product teams, marketers and agencies, e-commerce sellers, analysts and journalists.\n\nGood to know: Glystn covers public Instagram and TikTok posts, and reads YouTube only by link. Coverage is thin before November 2025, so totals describe about the last year. Countries are the creator's, not the audience's. Requires a Glystn account.",
+    "longDescription": "Search what people actually say in TikTok and Instagram videos with Glystn in ChatGPT: the spoken words and captions, not just hashtags.\n\nWith Social Search by Glystn, you can:\n• Find content ideas: see which videos are beating a creator's usual numbers in your niche, and the hooks and formats behind them.\n• Check a trend or demand: count how many videos mention a product, phrase or idea, and see how that has moved month by month over the past year.\n• Hear people in their own words: pull exact quotes, each with a link, on what people love, hate and wish for.\n• Compare brands: share of voice for up to 8 brands, products or ideas, and what drives each one.\n• Find and vet creators: build a shortlist from what creators say on camera, with their usual views and where they are.\n• Read a video by link: the transcript and numbers for a TikTok, Instagram or YouTube video.\n\nFor creators, founders and product teams, marketers and agencies, e-commerce sellers, analysts and journalists.\n\nGood to know: Glystn covers public Instagram and TikTok posts, and reads YouTube only by link. Coverage is thin before November 2025, so totals describe about the last year. Countries are the creator's, not the audience's. Requires a Glystn account.",
     "developerName": "Glystn",
     "category": "Data & Analytics",
     "capabilities": [

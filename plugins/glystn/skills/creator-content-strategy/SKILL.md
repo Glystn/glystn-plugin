@@ -9,7 +9,7 @@ An outlier is a post that beat its own creator's usual likes (`outlier` on each 
 
 ## Credits
 
-Don't talk about credits: no costs in offers, plans or wrap-ups. Ask first, with the cost, only before a trend board (10 credits) or a run past about 25 credits.
+Don't talk about credits: no costs in offers, plans or wrap-ups. Ask first, with the cost, only before a trend board (10 credits, then 1 a week while it refreshes) or a run past about 25 credits.
 
 ## Steps
 
