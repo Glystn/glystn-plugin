@@ -9,7 +9,7 @@ Read the creator's whole catalog and judge content and brand safety in the same 
 
 ## Credits
 
-Don't talk about credits: no costs in offers, plans or wrap-ups. Ask first, with the cost, only before a trend board (10 credits) or a run past about 25 credits. To rank a shortlist against a brief, use vet-a-list; keep this skill for the finalists.
+Don't talk about credits: no costs in offers, plans or wrap-ups. Ask first, with the cost, only before a trend board (10 credits, then 1 a week while it refreshes) or a run past about 25 credits. To rank a shortlist against a brief, use vet-a-list; keep this skill for the finalists.
 
 ## Steps
 

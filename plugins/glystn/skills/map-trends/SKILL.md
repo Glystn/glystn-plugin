@@ -1,13 +1,13 @@
 ---
 name: map-trends
-description: Use when asked "what are the trends in X", "what's trending this week", "what's working right now in X", "map the conversation about X", for white space, or for the themes inside a category. Clusters what Instagram and TikTok creators post about a topic into ranked trends with a Glystn trend board (10 credits), or reads Glystn's weekly trend board, and labels each trend Rising, Steady, Fading or One-off spike. For how big one topic is use size-a-trend, for why talk suddenly jumped use explain-a-spike, and for competing brands use share-of-voice instead.
+description: Use when asked "what are the trends in X", "what's trending this week", "what's working right now in X", "map the conversation about X", for white space, or for the themes inside a category. Clusters what Instagram and TikTok creators post about a topic into ranked trends with a Glystn trend board (10 credits, then 1 a week while it refreshes), or reads Glystn's weekly trend board, and labels each trend Rising, Steady, Fading or One-off spike. For how big one topic is use size-a-trend, for why talk suddenly jumped use explain-a-spike, and for competing brands use share-of-voice instead.
 ---
 
 # Map trends
 
 ## Credits
 
-A trend board costs 10 credits: say so and get a yes before starting one. Don't mention what the other calls cost (`get_trend_board` is free for listing and reading boards). There's no need to call `get_credit_balance` first: a board the account can't cover isn't started or charged.
+A trend board costs 10 credits, then 1 credit a week while it refreshes itself (it pauses when nobody has opened it for 4 weeks): say both and get a yes before starting one. Don't mention what the other calls cost (`get_trend_board` is free for listing and reading boards). There's no need to call `get_credit_balance` first: a board the account can't cover isn't started or charged.
 
 ## Glystn's weekly board
 
@@ -23,11 +23,11 @@ A trend board costs 10 credits: say so and get a yes before starting one. Don't 
 
 ## Trend labels
 
-Label the top 3 trends from monthly counts: one `count_mentions` per trend (one small row each), with the board's spec plus the trend's signature phrase as another `must` item, then compare the last 3 full months with the 3 before, never counting the month in progress. **Rising** is up 20% or more, **Fading** down 20% or more, **Steady** within 20%, and **One-off spike** is one month more than twice the others' median, then back down. On the weekly board, use each topic's and trend's own `stage` instead.
+Label the top 3 trends with one `count_mentions` per trend (one small row each), with the board's spec plus the trend's signature phrase as another `must` item and no dates. Read `growth.changePct`, how the trend's share of all posts moved between the latest 3 complete months and the 3 before: **Rising** is 20 or more, **Fading** -20 or less, **Steady** in between. Never work growth out from `monthly`: Glystn reads more posts every month, so almost every trend's counts climb. The one thing `monthly` can show is a **One-off spike**, whatever `changePct` says: in the last 6 full months, one is more than twice the median of the other five, then back down. When `changePct` is null or `growth` is missing, give no label and no percentage and say there is too little to tell. On the weekly board, use each topic's and trend's own `stage` instead.
 
 ## Report
 
-The top trends in order, each with what it is, how big it is, its label, how it performs (`avgLikes`, `avgLikeOutlier`; on the weekly board a trend's `breaksOut` rate against the usual 10%), and a linked example (quotes for the trend whose posts you pulled). Then what stands out: rising trends, formats that outperform, gaps nobody covers. Give each main claim a confidence (high, medium or low) with its reason (posts behind it, how many creators, whether it beats creators' usual), and name the evidence against it: a trend carried by a few creators, one viral post or paid posts, or a label resting on small monthly counts. Link the board (`boardUrl`) so the team can open it in Glystn.
+The top trends in order, each with what it is, how big it is, its label, how it performs (`avgLikes`, `avgLikeOutlier`; on the weekly board a trend's `breaksOut` rate against the usual 10%), and a linked example (quotes for the trend whose posts you pulled). Then what stands out: rising trends, formats that outperform, gaps nobody covers. Give each main claim a confidence (high, medium or low) with its reason (posts behind it, how many creators, whether it beats creators' usual), and name the evidence against it: a trend carried by a few creators, one viral post or paid posts, or a label resting on few posts (`growth.recent.posts` and `growth.earlier.posts`). Link the board (`boardUrl`) so the team can open it in Glystn.
 
 ## Ground rules
 

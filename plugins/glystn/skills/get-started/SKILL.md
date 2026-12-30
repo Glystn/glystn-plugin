@@ -35,7 +35,7 @@ Glystn searches what people say in Instagram and TikTok videos (spoken transcrip
 
 ## Credits
 
-Most calls cost 1 credit, refunded if it fails. `start_trend_board` costs 10 and `vet_creator_list` 1 per creator. `get_credit_balance`, `create_creator_list`, `get_creator_list`, `get_trend_board` without a `trendId` (listing and reading boards) and the hive tools are free. Say this when the user asks about credits, and otherwise don't bring credits up: ask first, with the cost, only before a trend board or a run past about 25 credits. There's no need to call `get_credit_balance` before a run: a call the account can't cover runs nothing, charges nothing and says what's short.
+Most calls cost 1 credit, refunded if it fails. `start_trend_board` costs 10, then 1 a week while the board refreshes (it pauses when nobody has opened it for 4 weeks), and `vet_creator_list` 1 per creator. `get_credit_balance`, `create_creator_list`, `get_creator_list`, `get_trend_board` without a `trendId` (listing and reading boards) and the hive tools are free. Say this when the user asks about credits, and otherwise don't bring credits up: ask first, with the cost, only before a trend board or a run past about 25 credits. There's no need to call `get_credit_balance` before a run: a call the account can't cover runs nothing, charges nothing and says what's short.
 
 ## Ground rules about Glystn data
 
