@@ -23,7 +23,7 @@ Label from `growth.changePct`: how the topic's share of all posts moved between 
 - **Rising:** `changePct` is 20 or more.
 - **Fading:** -20 or less.
 - **Steady:** in between.
-- **One-off spike,** whatever `changePct` says: in the last 6 full months of `monthly`, one month is more than twice the median of the other five and the months after it fall back. A spike is an event, not a trend. This is the only thing to read off `monthly`'s shape.
+- **One-off spike,** whatever `changePct` says: in the last 6 full months of `monthly`, one month is more than twice the median of the other five and the months after it fall back. A spike is an event, not a trend. This is the only thing to read off `monthly`'s shape. When the user's own dates leave fewer than 6 full months in `monthly`, skip this check.
 
 Give the label with `changePct`, called the change in its share of all posts, and the two periods it compares. When `changePct` is null, give no label and no percentage: give the two periods' post counts when they are there and say why from `growth.status` (`no_earlier_posts`, `too_few_earlier_posts` or `no_posts`: too few posts to tell; `not_measured`: it can't be measured with these filters; `failed`: the check didn't finish, so count once more). When there is no `growth` at all, say the direction isn't known.
 

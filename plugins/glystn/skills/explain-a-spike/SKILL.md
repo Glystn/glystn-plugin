@@ -33,7 +33,7 @@ Don't talk about credits: no costs in offers, plans or wrap-ups. Ask first, with
 
 Glystn finds most posts as it crawls creators, so the last two to three weeks are still filling in. The latest week can read about half its final size, and the last few days far lower.
 
-- Never call a drop inside the last 10 days.
+- Never call a drop inside the last two to three weeks.
 - Say that a spike that started this week will grow as more posts land.
 
 ## Report
